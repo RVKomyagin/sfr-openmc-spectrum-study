@@ -1,0 +1,9 @@
+cases:
+  - name: demo_boc_nominal
+    state: BOC
+    coolant: nominal
+    cladding: A
+  - name: demo_boc_void
+    state: BOC
+    coolant: void
+    cladding: A

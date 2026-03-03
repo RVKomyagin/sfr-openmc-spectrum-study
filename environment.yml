@@ -1,0 +1,11 @@
+name: sfr-openmc
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - openmc
+  - numpy
+  - pandas
+  - matplotlib
+  - pyyaml
+  - h5py

@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Results / OpenMC run artifacts
+results/*
+!results/.gitkeep
+statepoint.*.h5
+summary.h5
+tallies.out
+*.out
+*.log
+
+# OpenMC XML outputs
+plots.xml
+geometry.xml
+materials.xml
+settings.xml
+tallies.xml
